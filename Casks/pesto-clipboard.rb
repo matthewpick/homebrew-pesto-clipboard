@@ -1,19 +1,18 @@
 cask "pesto-clipboard" do
-  version "0.3.5"
-  sha256 "c1d4a321d679e1e28b083c79bf1f03397c35ae455134667c9e931cdb79793a9d"
+  version "0.4.0"
+  sha256 "8e1b6c9e230d672091af2d871e53dff1de1e5ca9bd7d11afc636e2c8c54b2ae9"
 
   url "https://github.com/matthewpick/pesto-clipboard/releases/download/v#{version}/PestoClipboard-#{version}.dmg"
   name "Pesto Clipboard"
-  desc "Clipboard manager"
+  desc "Clipboard manager for macOS"
   homepage "https://github.com/matthewpick/pesto-clipboard"
 
-  depends_on macos: :sonoma
+  depends_on macos: ">= :sonoma"
 
   app "Pesto Clipboard.app"
 
   zap trash: [
     "~/Library/Application Support/PestoClipboard",
-    "~/Library/Containers/com.pestoclipboard.PestoClipboard",
     "~/Library/Preferences/com.pestoclipboard.PestoClipboard.plist",
   ]
 end
