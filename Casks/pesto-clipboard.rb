@@ -7,7 +7,7 @@ cask "pesto-clipboard" do
   desc "Clipboard manager for macOS"
   homepage "https://github.com/matthewpick/pesto-clipboard"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Pesto Clipboard.app"
 
